@@ -1,0 +1,129 @@
+/* 仅在个人主页内嵌（?embed=1）时生效的视觉增强样式：完全不改动任何交互逻辑 */
+html.portfolio-embed,
+html.portfolio-embed body {
+  background: #121211 !important;
+  color: #f4f3ee;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* 去掉外层假桌面壁纸与假 macOS 顶部菜单栏，让核心 Omni Agent 窗口 100% 铺满展示台 */
+html.portfolio-embed .menubar {
+  display: none !important;
+}
+
+html.portfolio-embed .desktop {
+  padding: 0 !important;
+  min-height: 0 !important;
+  height: 100dvh !important;
+  background: #121211 !important;
+  background-image: none !important;
+}
+
+html.portfolio-embed .window {
+  max-width: none !important;
+  width: 100% !important;
+  height: 100% !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: #131312 !important;
+  --window: #131312;
+  --panel: #1a1a18;
+  --line: rgba(255, 255, 255, 0.09);
+  --muted: #98978f;
+  --highlight: #f4f3ee;
+}
+
+html.portfolio-embed .window.fullscreen {
+  inset: 0 !important;
+  height: 100dvh !important;
+}
+
+/* 更精致的暗黑工作室视觉层次与卡片质感 */
+html.portfolio-embed .titlebar {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  background: #171715;
+}
+
+html.portfolio-embed .home {
+  background-color: #131312;
+  background-image:
+    radial-gradient(ellipse 68% 48% at 50% 24%, rgba(255, 255, 255, 0.045), transparent 72%),
+    radial-gradient(circle, rgba(255, 255, 255, 0.065) 0.75px, transparent 0.9px);
+  background-size: 100% 100%, 20px 20px;
+}
+
+html.portfolio-embed .home:before {
+  background: radial-gradient(ellipse at center, transparent 32%, #131312 82%);
+}
+
+html.portfolio-embed .hero h1 {
+  letter-spacing: -0.035em;
+  color: #f4f3ee;
+}
+
+html.portfolio-embed .hero h1 em {
+  background: linear-gradient(120deg, #ffffff 0%, #c8c7bf 55%, #f0a177 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+html.portfolio-embed .agent-card {
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+}
+
+html.portfolio-embed .agent-card:hover {
+  background: rgba(255, 255, 255, 0.065);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+html.portfolio-embed .agent-card.active {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(244, 243, 238, 0.65);
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.36);
+}
+
+html.portfolio-embed .home-composer,
+html.portfolio-embed .chat-composer {
+  background: linear-gradient(145deg, #1d1d1a, #171715);
+  border-color: rgba(255, 255, 255, 0.16);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+html.portfolio-embed .home-composer:focus-within,
+html.portfolio-embed .chat-composer:focus-within {
+  border-color: rgba(244, 243, 238, 0.42);
+}
+
+html.portfolio-embed .panel {
+  background: #181816;
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+html.portfolio-embed .prompt-chip {
+  background: rgba(255, 255, 255, 0.025);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+html.portfolio-embed .prompt-chip:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+html.portfolio-embed .view-switch {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: #121211;
+}
+
+html.portfolio-embed .view-switch button.active {
+  background: #f4f3ee;
+  color: #0d0d0c;
+}
+
+html.portfolio-embed .send-btn {
+  background: #f4f3ee;
+  color: #0d0d0c;
+}
